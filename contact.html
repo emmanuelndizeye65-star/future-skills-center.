@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find sample contact information and a demonstration contact form for Future Skills Learning Center.">
+    <title>Contact | Future Skills Learning Center</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="images/logo.svg" alt="Future Skills Learning Center logo" width="110" height="80"></a>
+        <h1>Future Skills Learning Center</h1>
+        <p>Learn. Build. Create. Grow.</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="contact-details">
+            <h2>Contact Information</h2>
+            <p>Use the sample details below to practise the HTML <code>address</code>
+                element and clickable email and telephone links.</p>
+            <address>
+                Future Skills Learning Center<br>
+                KG 123 Street, Kigali, Rwanda<br>
+                Email: <a href="mailto:info@futureskills.example">info@futureskills.example</a><br>
+                Telephone: <a href="tel:+250700000000">+250 700 000 000</a>
+            </address>
+            <p><small>These contact details are fictional examples and are not monitored.</small></p>
+        </section>
+
+        <section id="contact-form">
+            <h2>Send Us a Message</h2>
+            <p>This form demonstrates labelled controls. It does not send messages
+                because the project has no back-end server.</p>
+            <form action="#" method="post">
+                <p>
+                    <label for="contactName">Name:</label><br>
+                    <input type="text" id="contactName" name="contactName"
+                           minlength="2" maxlength="100" required>
+                </p>
+                <p>
+                    <label for="contactEmail">Email:</label><br>
+                    <input type="email" id="contactEmail" name="contactEmail" required>
+                </p>
+                <p>
+                    <label for="subject">Subject:</label><br>
+                    <input type="text" id="subject" name="subject"
+                           minlength="3" maxlength="120" required>
+                </p>
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="6" cols="55"
+                              minlength="10" maxlength="1500" required></textarea>
+                </p>
+                <button type="submit">Send Message</button>
+                <button type="reset">Clear Message</button>
+            </form>
+        </section>
+
+        <section id="location">
+            <h2>Find Us</h2>
+            <p>The center is fictional. The map below points to central Kigali as a
+                general example location, not to a real learning-center building.</p>
+            <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=30.045%2C-1.965%2C30.105%2C-1.925&amp;layer=mapnik"
+                title="Map showing a general area of central Kigali, Rwanda"
+                width="600"
+                height="400"
+                loading="lazy">
+            </iframe>
+            <p><a href="https://www.openstreetmap.org/#map=14/-1.945/30.075">View the map on OpenStreetMap</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Future Skills Learning Center. All rights reserved.</p>
+        <p><a href="index.html">Return to home</a></p>
+        <p><small>Fictional educational project.</small></p>
+    </footer>
+</body>
+</html>

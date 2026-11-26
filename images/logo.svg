@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-labelledby="t d">
+<title id="t">Future Skills Learning Center logo</title><desc id="d">An open book with a rising sun and the initials FS.</desc>
+<rect width="240" height="150" rx="18" fill="#eef6ff"/>
+<path d="M35 92 Q75 70 112 94 Q150 70 205 92 L205 125 Q150 105 120 128 Q80 105 35 125Z" fill="#ffffff" stroke="#174a78" stroke-width="5"/>
+<path d="M120 94V126" stroke="#174a78" stroke-width="4"/>
+<circle cx="120" cy="42" r="23" fill="#f4b942"/>
+<path d="M78 72 Q120 10 162 72" fill="none" stroke="#168c82" stroke-width="7" stroke-linecap="round"/>
+<text x="120" y="145" text-anchor="middle" font-family="Arial" font-size="10" fill="#174a78">FUTURE SKILLS</text>
+</svg>

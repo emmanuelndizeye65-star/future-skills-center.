@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Use the demonstration registration form to explore courses at Future Skills Learning Center.">
+    <title>Register | Future Skills Learning Center</title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="images/logo.svg" alt="Future Skills Learning Center logo" width="110" height="80"></a>
+        <h1>Future Skills Learning Center</h1>
+        <p>Learn. Build. Create. Grow.</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="register.html" aria-current="page">Register</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="registration-information">
+            <h2>Course Registration</h2>
+            <p>Complete the form below to practise using HTML form elements.
+                Fields marked as required must be completed before the browser
+                allows a submission attempt.</p>
+            <p><strong>Demonstration notice:</strong> This static HTML form does not
+                send or store applications. Do not enter private or sensitive information.</p>
+        </section>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <p>
+                    <label for="fullName">Full Name:</label><br>
+                    <input type="text" id="fullName" name="fullName"
+                           minlength="3" maxlength="100" autocomplete="name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email"
+                           autocomplete="email" required>
+                </p>
+
+                <p>
+                    <label for="phone">Telephone:</label><br>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="+250 7XX XXX XXX"
+                           pattern="\+?[0-9 ]{9,16}" autocomplete="tel">
+                </p>
+
+                <p>
+                    <label for="birthDate">Date of Birth:</label><br>
+                    <input type="date" id="birthDate" name="birthDate"
+                           min="1940-01-01" max="2012-12-31" required>
+                </p>
+
+                <fieldset>
+                    <legend>Gender (optional)</legend>
+                    <input type="radio" id="genderFemale" name="gender" value="female">
+                    <label for="genderFemale">Female</label>
+
+                    <input type="radio" id="genderMale" name="gender" value="male">
+                    <label for="genderMale">Male</label>
+
+                    <input type="radio" id="genderPreferNot" name="gender" value="prefer-not-to-say">
+                    <label for="genderPreferNot">Prefer not to say</label>
+                </fieldset>
+            </fieldset>
+
+            <fieldset>
+                <legend>Course Preferences</legend>
+
+                <p>
+                    <label for="course">Select Course:</label><br>
+                    <select id="course" name="course" required>
+                        <option value="">Choose a course</option>
+                        <option value="web-development">Web Development</option>
+                        <option value="computer-literacy">Computer Literacy</option>
+                        <option value="graphic-design">Graphic Design</option>
+                        <option value="english-language">English Language</option>
+                        <option value="entrepreneurship">Entrepreneurship</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Preferred Study Mode</legend>
+                    <input type="radio" id="online" name="studyMode" value="online" required>
+                    <label for="online">Online</label>
+
+                    <input type="radio" id="physical" name="studyMode" value="physical">
+                    <label for="physical">In Person</label>
+
+                    <input type="radio" id="hybrid" name="studyMode" value="hybrid">
+                    <label for="hybrid">Hybrid</label>
+                </fieldset>
+
+                <p>
+                    <label for="educationLevel">Highest Education Level:</label><br>
+                    <select id="educationLevel" name="educationLevel" required>
+                        <option value="">Choose your level</option>
+                        <option value="primary">Primary</option>
+                        <option value="lower-secondary">Lower Secondary</option>
+                        <option value="upper-secondary">Upper Secondary</option>
+                        <option value="technical-vocational">Technical or Vocational</option>
+                        <option value="other">Other</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="startDate">Preferred Start Date:</label><br>
+                    <input type="date" id="startDate" name="startDate"
+                           min="2026-11-25" required>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Your Motivation</legend>
+                <p>
+                    <label for="motivation">Why would you like to join this course?</label><br>
+                    <textarea id="motivation" name="motivation" rows="6" cols="55"
+                              minlength="20" maxlength="1000" required></textarea>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Confirmation</legend>
+                <input type="checkbox" id="terms" name="terms" value="agreed" required>
+                <label for="terms">I confirm that the information I entered is accurate
+                    and understand that this is a demonstration form.</label>
+            </fieldset>
+
+            <p>
+                <button type="submit">Submit Application</button>
+                <button type="reset">Clear Form</button>
+            </p>
+        </form>
+
+        <section id="form-learning-notes">
+            <h2>What This Form Demonstrates</h2>
+            <ul>
+                <li><code>label</code> connects readable text to a form control.</li>
+                <li><code>name</code> identifies the data field when a form is submitted.</li>
+                <li><code>required</code> asks the browser to check that a value is provided.</li>
+                <li><code>fieldset</code> and <code>legend</code> group related controls.</li>
+                <li><code>type</code> gives the browser information about the kind of input expected.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Future Skills Learning Center. All rights reserved.</p>
+        <p><a href="contact.html">Contact us</a></p>
+        <p><small>This form is for HTML learning only. It has no server-side processing.</small></p>
+    </footer>
+</body>
+</html>
